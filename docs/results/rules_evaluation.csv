@@ -1,0 +1,15 @@
+sample,rule,declined_loans,declined_share,prevented_bad_pct,lost_good_pct,bad_rate_declined,bad_rate_accepted,ratio_prevented_to_lost
+test,R0 no rule (approve all),0,0.0,0.0,0.0,0.0,0.1086,
+test,"R1 amount > 194,262",112,0.32,0.4474,0.3045,0.1518,0.0882,1.47
+test,"R2 amount > 300,000",41,0.1171,0.1579,0.1122,0.1463,0.1036,1.41
+test,"R3 amount > 194,262 AND duration >= 36",109,0.3114,0.4211,0.2981,0.1468,0.0913,1.41
+test,R4 region in training top-3 risk regions,144,0.4114,0.5,0.4006,0.1319,0.0922,1.25
+test,R5 R1 OR R4,212,0.6057,0.7368,0.5897,0.1321,0.0725,1.25
+test,R6 age at loan >= 60,11,0.0314,0.0526,0.0288,0.1818,0.1062,1.82
+all loans,R0 no rule (approve all),0,0.0,0.0,0.0,0.0,0.1114,
+all loans,"R1 amount > 194,262",195,0.2859,0.4737,0.2624,0.1846,0.0821,1.81
+all loans,"R2 amount > 300,000",82,0.1202,0.2237,0.1073,0.2073,0.0983,2.09
+all loans,"R3 amount > 194,262 AND duration >= 36",191,0.2801,0.4605,0.2574,0.1832,0.0835,1.79
+all loans,R4 region in training top-3 risk regions,311,0.456,0.5658,0.4422,0.1383,0.0889,1.28
+all loans,R5 R1 OR R4,421,0.6173,0.7632,0.599,0.1378,0.069,1.27
+all loans,R6 age at loan >= 60,17,0.0249,0.0263,0.0248,0.1176,0.1113,1.06

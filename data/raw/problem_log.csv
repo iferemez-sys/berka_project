@@ -1,0 +1,10 @@
+,count
+clients.avg_salary: blanked values,20
+clients.district_name: misspelled,8
+clients: duplicated rows added,14
+loans.payments: blanked values,20
+loans.date: dates rewritten as dd.mm.yyyy,205
+loans: duplicated rows added,14
+transactions.operation: blanked values,367
+transactions.date: dates rewritten as dd.mm.yyyy,4417
+transactions: duplicated rows added,294

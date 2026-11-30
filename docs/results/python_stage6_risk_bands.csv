@@ -1,0 +1,4 @@
+band,loans,avg_amount,avg_payment,bad_loans,bad_rate
+low,276,62122,3445,22,0.0797
+medium,265,150219,3994,29,0.1094
+high,141,328426,6020,25,0.1773

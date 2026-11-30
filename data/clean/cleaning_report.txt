@@ -1,0 +1,31 @@
+clients: dropped 14 duplicate rows
+clients: fixed 8 misspelled district names via merge with districts.csv
+clients: filled 20 missing avg_salary from the district table (fillna + map)
+loans: dropped 14 duplicate rows
+loans: payments == amount/duration on all known rows (max gap 0.00 CZK) -> the data implies 0% interest
+loans: filled 20 missing payments with amount/duration
+transactions: dropped 294 duplicate rows (trans_id unique: True)
+transactions: 2859 blank operation values set to UNKNOWN (most are interest rows that are blank in the original data; 3% of the others were blanked on purpose and cannot be recovered); blank k_symbol set to NONE
+check clients: 682 rows after cleaning vs 682 prepared rows -> OK
+check loans: 682 rows after cleaning vs 682 prepared rows -> OK
+check transactions: 14724 rows after cleaning vs 14724 prepared rows -> OK
+check loans.payments recovered exactly for 682 of 682 loans
+check clients.avg_salary recovered exactly for 682 of 682 clients
+
+Bad-loan rate by age band (rows) and duration in months (columns):
+duration     12     24     36     48     60
+age_band                                   
+<30       0.026  0.128  0.095  0.178  0.114
+30-39     0.036  0.146  0.097  0.132  0.156
+40-49     0.192  0.114  0.080  0.045  0.075
+50-59     0.091  0.050  0.207  0.065  0.154
+60+       0.167  0.333  0.000  0.000  0.000
+
+Number of loans in the same cells:
+duration  12  24  36  48  60
+age_band                    
+<30       38  39  42  45  44
+30-39     28  41  31  38  32
+40-49     26  35  25  22  40
+50-59     33  20  29  31  26
+60+        6   3   3   2   3

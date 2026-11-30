@@ -1,0 +1,34 @@
+district_name,region,loans,bad_loans,bad_loan_rate_pct
+Opava,north Moravia,8,3,37.5
+Svitavy,east Bohemia,12,3,25.0
+Tabor,south Bohemia,8,2,25.0
+Kutna Hora,central Bohemia,8,2,25.0
+Jesenik,north Moravia,8,2,25.0
+Prostejov,south Moravia,9,2,22.2
+Brno - mesto,south Moravia,23,5,21.7
+Olomouc,north Moravia,15,3,20.0
+Tachov,west Bohemia,11,2,18.2
+Kromeriz,south Moravia,11,2,18.2
+Ostrava - mesto,north Moravia,20,3,15.0
+Rokycany,west Bohemia,8,1,12.5
+Karvina,north Moravia,25,3,12.0
+Rakovnik,central Bohemia,9,1,11.1
+Ceske Budejovice,south Bohemia,9,1,11.1
+Praha - zapad,central Bohemia,10,1,10.0
+Kolin,central Bohemia,11,1,9.1
+Jindrichuv Hradec,south Bohemia,11,1,9.1
+Brno - venkov,south Moravia,11,1,9.1
+Prachatice,south Bohemia,12,1,8.3
+Hl.m. Praha,Prague,79,6,7.6
+Usti nad Orlici,east Bohemia,15,1,6.7
+Frydek - Mistek,north Moravia,15,1,6.7
+Zlin,south Moravia,16,1,6.3
+Louny,north Bohemia,13,0,0.0
+Pardubice,east Bohemia,10,0,0.0
+Uherske Hradiste,south Moravia,9,0,0.0
+Plzen - jih,west Bohemia,9,0,0.0
+Nymburk,central Bohemia,9,0,0.0
+Vyskov,south Moravia,8,0,0.0
+Nachod,east Bohemia,8,0,0.0
+Hodonin,south Moravia,8,0,0.0
+Chomutov,north Bohemia,8,0,0.0

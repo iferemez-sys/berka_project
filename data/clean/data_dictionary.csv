@@ -1,0 +1,32 @@
+table,column,type,meaning,allowed_values
+clients,client_id,int,Client identifier (PK),unique
+clients,birth_number,int,Original YYMMDD birth number (women: month+50),6 digits
+clients,birth_date,date,Real birth date derived from birth_number,1900-1980
+clients,gender,text,M/F derived from birth_number,"M, F"
+clients,district_id,int,District of client (FK to districts),1-77
+clients,district_name,text,District name (cleaned),77 names
+clients,region,text,Region of the district,8 regions
+clients,avg_salary,int,Average salary in the district (CZK),>0
+clients,account_id,int,Account owned by the client,unique
+loans,loan_id,int,Loan identifier (PK),unique
+loans,account_id,int,Account of the loan (FK),unique per loan
+loans,client_id,int,Owner of the account (FK),
+loans,loan_date,date,Date the loan was granted,1993-1998
+loans,amount,int,Loan amount (CZK),"4,980-590,820"
+loans,duration,int,Loan duration in months,"12,24,36,48,60"
+loans,payments,float,Monthly payment (CZK),>0
+loans,status,text,"A finished-paid, B finished-not paid, C running-OK, D running-in debt","A,B,C,D"
+loans,status_label,text,English label of status,
+loans,bad_loan,int,"1 if status is B or D, else 0","0,1"
+transactions,trans_id,int,Transaction identifier (PK),unique
+transactions,account_id,int,Account (FK),
+transactions,trans_date,date,Transaction date,1994
+transactions,type,text,PRIJEM credit / VYDAJ withdrawal / VYBER cash withdrawal,"PRIJEM,VYDAJ,VYBER"
+transactions,type_en,text,English label of type,
+transactions,operation,text,Czech operation code (UNKNOWN when blank),
+transactions,operation_en,text,English label of operation,
+transactions,amount,float,"Transaction amount (CZK, always positive)",>0
+transactions,balance,float,Account balance after the transaction (CZK),can be negative
+transactions,k_symbol,text,Czech characterisation code (NONE when blank),
+transactions,k_symbol_en,text,English label of k_symbol,
+account_summary,*,,"One row per loan = loans x clients x per-account transaction summary (n_transactions, total_credit, total_withdrawal, avg_balance, min_balance) + age_at_loan, age_band",

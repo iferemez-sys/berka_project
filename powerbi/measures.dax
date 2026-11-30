@@ -1,0 +1,14 @@
+-- Stage 11 - DAX measures (create them in a table called "_Measures" or on the loans table)
+Loans            = COUNTROWS ( loans )
+Portfolio (CZK)  = SUM ( loans[amount] )
+Bad Loans        = CALCULATE ( COUNTROWS ( loans ), loans[status] IN { "B", "D" } )
+Bad Loan %       = DIVIDE ( [Bad Loans], [Loans], 0 )
+Avg Loan (CZK)   = AVERAGE ( loans[amount] )
+Avg Balance (CZK)= AVERAGE ( transactions[balance] )               -- only accounts with 1994 transactions
+Withdrawal Share = DIVIDE ( CALCULATE ( COUNTROWS ( transactions ), transactions[type] IN { "VYDAJ", "VYBER" } ), COUNTROWS ( transactions ), 0 )
+Monthly Volume   = SUM ( transactions[amount] )
+Bad Loan % vs Portfolio = [Bad Loan %] - CALCULATE ( [Bad Loan %], ALL ( loans ) )     -- difference from the overall rate (use in a table / conditional formatting)
+Avg Age at Loan  = AVERAGE ( account_summary[age_at_loan] )       -- optional: import account_summary.csv as well
+
+-- Calculated table for a date axis (Modeling > New table)
+Calendar = ADDCOLUMNS ( CALENDAR ( DATE ( 1993, 1, 1 ), DATE ( 1998, 12, 31 ) ), "Year", YEAR ( [Date] ), "Month", FORMAT ( [Date], "yyyy-mm" ) )

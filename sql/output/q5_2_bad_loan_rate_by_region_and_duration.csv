@@ -1,0 +1,41 @@
+region,duration,loans,bad_loan_rate_pct
+Prague,12,19,0.0
+Prague,24,17,11.8
+Prague,36,18,5.6
+Prague,48,13,7.7
+Prague,60,12,16.7
+central Bohemia,12,18,11.1
+central Bohemia,24,23,26.1
+central Bohemia,36,17,0.0
+central Bohemia,48,10,10.0
+central Bohemia,60,19,5.3
+east Bohemia,12,12,8.3
+east Bohemia,24,15,13.3
+east Bohemia,36,14,14.3
+east Bohemia,48,17,0.0
+east Bohemia,60,29,10.3
+north Bohemia,12,10,0.0
+north Bohemia,24,18,0.0
+north Bohemia,36,14,7.1
+north Bohemia,48,13,0.0
+north Bohemia,60,7,0.0
+north Moravia,12,28,10.7
+north Moravia,24,23,8.7
+north Moravia,36,18,16.7
+north Moravia,48,26,26.9
+north Moravia,60,22,18.2
+south Bohemia,12,13,15.4
+south Bohemia,24,11,9.1
+south Bohemia,36,11,18.2
+south Bohemia,48,16,18.8
+south Bohemia,60,10,10.0
+south Moravia,12,23,4.3
+south Moravia,24,20,10.0
+south Moravia,36,26,15.4
+south Moravia,48,31,12.9
+south Moravia,60,33,12.1
+west Bohemia,12,8,25.0
+west Bohemia,24,11,18.2
+west Bohemia,36,12,16.7
+west Bohemia,48,12,0.0
+west Bohemia,60,13,15.4

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.Rhistory
+.Rproj.user/
+data/original/*
+!data/original/README.md

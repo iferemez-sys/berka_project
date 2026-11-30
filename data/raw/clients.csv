@@ -1,0 +1,697 @@
+client_id,birth_number,district_id,district_name,region,avg_salary,account_id
+4428,540309,38,Louny,north Bohemia,8965.0,3674
+5701,596122,2,Benesov,central Bohemia,8507.0,4727
+7914,666024,38,Louny,north Bohemia,8965.0,6555
+1051,715826,73,Opava,north Moravia,8746.0,873
+6829,636224,10,Praha - vychod,central Bohemia,10124.0,5650
+2719,646030,29,Rokycany,west Bohemia,8843.0,2245
+8610,485502,55,Brno - venkov,south Moravia,8743.0,7133
+10963,440615,1,Hl.m. Praha,Prague,12541.0,8899
+3001,581007,1,Hl.m. Praha,Prague,12541.0,2486
+6895,710624,42,Havlickuv Brod,east Bohemia,8388.0,5700
+7411,635125,54,Brno - mesto,south Moravia,9897.0,6138
+8030,670719,1,Hl.m. Praha,Prague,12541.0,6649
+9362,735719,56,Breclav,south Moravia,8772.0,7559
+383,395517,15,Cesky Krumlov,south Bohemia,9045.0,314
+4786,380816,54,Brno - mesto,south Moravia,9897.0,3967
+9987,505619,73,Opava,north Moravia,8746.0,8085
+944,701218,39,Most,north Bohemia,10446.0,789
+6417,500107,40,Teplice,north Bohemia,9317.0,5313
+13095,500316,76,Sumperk,north Moravia,8369.0,10650
+2181,680722,46,Nachod,east Bohemia,8369.0,1801
+1662,670907,53,Blansko,south Moravia,8240.0,1374
+8076,505727,16,Jindrichuv Hradec,south Bohemia,8427.0,6688
+7311,490518,56,Breclav,south Moravia,8772.0,6051
+8598,576231,46,Nachod,east Bohemia,8369.0,7123
+11381,795726,57,Hodonin,south Moravia,8720.0,9242
+3072,360414,1,Hl.m. Praha,Prague,12541.0,2545
+12181,610819,1,Hl.m. Praha,Prague,12541.0,9897
+5050,510119,62,Uherske Hradiste,south Moravia,8544.0,4190
+6122,685216,6,Kutna Hora,central Bohemia,8546.0,5072
+10813,795513,1,Hl.m. Praha,Prague,12541.0,8772
+2501,406204,70,Karvina,north Moravia,10177.0,2062
+424,471008,1,Hl.m. Praha,Prague,12541.0,347
+11327,471021,72,Olomouc,north Moravia,8994.0,9199
+11574,445420,1,Hl.m. Praha,Prague,12541.0,9403
+3335,670210,11,Praha - zapad,central Bohemia,9622.0,2762
+6571,715324,72,Olomouc,north Moravia,8994.0,5445
+1509,425419,62,Uherske Hradiste,south Moravia,8544.0,1250
+5978,445127,33,Decin,north Bohemia,8705.0,4949
+10563,490107,68,Frydek - Mistek,north Moravia,9893.0,8564
+11794,706007,31,Tachov,west Bohemia,8930.0,9583
+11978,711009,54,Brno - mesto,south Moravia,9897.0,9731
+530,575927,29,Rokycany,west Bohemia,8843.0,440
+414,476019,46,Nachod,east Bohemia,8369.0,339
+2153,495516,36,Liberec,north Bohemia,9198.0,1776
+2494,710106,37,Litomerice,north Bohemia,9065.0,2055
+12643,625720,69,Jesenik,north Moravia,8173.0,10280
+11911,391024,8,Mlada Boleslav,central Bohemia,11277.0,9677
+11372,610928,11,Praha - zapad,central Bohemia,9622.0,9236
+5526,470319,27,Plzen - jih,west Bohemia,8561.0,4585
+7422,581126,74,Ostrava - mesto,north Moravia,10673.0,6148
+11713,515411,59,Kromeirz,south Moravia,8444.0,9513
+1133,585915,37,Litomerice,north Bohemia,9065.0,940
+10023,735320,59,Kromeriz,south Moravia,8444.0,8114
+5860,640422,47,Pardubice,east Bohemia,9538.0,4852
+12662,530601,14,Ceske Budejovice,south Bohemia,10045.0,10297
+5928,705910,42,Havlickuv Brod,east Bohemia,8388.0,4907
+9933,411015,74,Ostrava - mesto,north Moravia,10673.0,8041
+12485,655410,34,Chomutov,north Bohemia,9675.0,10148
+13923,795222,7,Melnik,central Bohemia,9920.0,11327
+2291,570919,6,Kutna Hora,central Bohemia,8546.0,1888
+13260,775527,72,Olomouc,north Moravia,8994.0,10788
+8276,795608,43,Hradec Kralove,east Bohemia,9425.0,6856
+7594,495407,64,Zlin,south Moravia,9624.0,6289
+655,421210,32,Ceska Lipa,north Bohemia,9272.0,544
+2288,575823,32,Ceska Lipa,north Bohemia,9272.0,1886
+9427,706109,62,Uherske Hradiste,south Moravia,8544.0,7614
+4754,396228,27,Plzen - jih,west Bohemia,8561.0,3942
+13417,516117,25,Klatovy,west Bohemia,8554.0,10915
+7796,755927,50,Svitavy,east Bohemia,8187.0,6461
+370,565105,71,Novy Jicin,north Moravia,8678.0,303
+2635,666210,67,Bruntal,north Moravia,8110.0,2176
+9929,675719,47,Pardubice,east Bohemia,9538.0,8038
+12738,606029,23,Cheb,west Bohemia,8624.0,10351
+11497,595717,11,Praha - zapad,central Bohemia,9622.0,9337
+9914,421208,36,Liberec,north Bohemia,9198.0,8026
+8764,405707,70,Karvina,north Moravia,10177.0,7262
+7855,645130,7,Melnik,central Bohemia,9920.0,6505
+2392,550521,26,Plzen - mesto,west Bohemia,10787.0,1967
+6922,395427,14,Ceske Budejovice,south Bohemia,10045.0,5724
+8200,445531,1,Hl.m. Praha,Prague,12541.0,6792
+12220,716112,60,Prostejov,south Moravia,8441.0,9928
+5866,785403,67,Bruntal,north Moravia,8110.0,4858
+3519,491215,74,Ostrava - mesto,north Moravia,10673.0,2912
+3608,471209,66,Zdar nad Sazavou,south Moravia,8512.0,2988
+3326,526226,57,Hodonin,south Moravia,8720.0,2754
+1102,350129,72,Olomouc,north Moravia,8994.0,915
+1816,510724,62,Uherske Hradiste,south Moravia,8544.0,1498
+11379,520528,74,Ostrava - mesto,north Moravia,10673.0,9241
+11093,590129,40,Teplice,north Bohemia,9317.0,9006
+5977,790531,43,Hradec Kralove,east Bohemia,9425.0,4948
+4114,640209,63,Vyskov,south Moravia,8288.0,3403
+1286,505313,52,Usti nad Orlici,east Bohemia,8363.0,1071
+5873,795406,5,Kolin,central Bohemia,9307.0,4863
+12586,470130,27,Plzen - jih,west Bohemia,8561.0,10233
+9715,776130,35,Jablonec n. Nisou,north Bohemia,8867.0,7857
+25,395423,21,Tabor,south Bohemia,9104.0,19
+11873,636120,38,Louny,north Bohemia,8965.0,9645
+12358,430705,17,Pelhrimov,south Bohemia,8114.0,10049
+12144,801123,2,Benesov,central Bohemia,8507.0,9869
+13231,590701,1,Hl.m. Praha,Prague,12541.0,10762
+13261,440801,75,Prerov,north Moravia,8819.0,10789
+8661,545511,1,Hl.m. Praha,Prague,12541.0,7176
+7348,776026,6,Kutna Hora,central Bohemia,8546.0,6083
+5760,480508,66,Zdar nad Sazavou,south Moravia,8512.0,4774
+6764,440412,19,Prachatice,south Bohemia,8402.0,5602
+7787,510710,34,Chomutov,north Bohemia,9675.0,6453
+6610,540603,57,Hodonin,south Moravia,8720.0,5477
+3251,626228,52,Usti nad Orlici,east Bohemia,8363.0,2694
+12750,405525,21,Tabor,south Bohemia,9104.0,10361
+2503,775923,54,Brno - mesto,south Moravia,9897.0,2064
+13971,626019,67,Bruntal,north Moravia,8110.0,11362
+12468,690704,22,Domazlice,west Bohemia,8620.0,10134
+2915,545222,33,Decin,north Bohemia,8705.0,2413
+2430,371028,5,Kolin,central Bohemia,9307.0,2000
+5563,760101,1,Hl.m. Praha,Prague,,4616
+2550,766012,1,Hl.m. Praha,Prague,12541.0,2106
+12695,790316,68,Frydek - Mistek,north Moravia,9893.0,10320
+6299,360809,1,Hl.m. Praha,Prague,12541.0,5213
+7753,785923,70,Karvina,north Moravia,10177.0,6425
+4993,735627,1,Hl.m. Praha,Prague,12541.0,4144
+9217,405130,19,Prachatice,south Bohemia,8402.0,7437
+12754,600820,55,Brno - venkov,south Moravia,8743.0,10364
+1516,466017,38,Louny,north Bohemia,8965.0,1256
+2235,405420,14,Ceske Budejovice,south Bohemia,10045.0,1843
+11686,486018,21,Tabor,south Bohemia,9104.0,9494
+6567,786121,5,Kolin,central Bohemia,9307.0,5442
+13346,560415,50,Svitavy,east Bohemia,8187.0,10857
+376,735108,14,Ceske Budejovice,south Bohemia,10045.0,309
+8091,710210,5,Kolin,central Bohemia,9307.0,6701
+810,455924,58,Jihlava,south Moravia,8757.0,675
+7127,570929,3,Beroun,central Bohemia,8980.0,5891
+2720,495905,1,Hl.m. Praha,Prague,12541.0,2246
+5134,675719,58,Jihlava,south Moravia,8757.0,4260
+512,655803,60,Prostejov,south Moravia,8441.0,426
+3103,735307,64,Zlin,south Moravia,9624.0,2572
+2647,400326,9,Nymburk,central Bohemia,8899.0,2187
+5224,490724,29,Rokycany,west Bohemia,8843.0,4337
+12810,641014,39,Most,north Bohemia,10446.0,10411
+1499,516129,74,Ostrava - mesto,north Moravia,10673.0,1242
+10282,790619,1,Hl.m. Praha,Prague,12541.0,8327
+11329,615131,69,Jesenik,north Moravia,8173.0,9201
+2136,405724,28,Plzen - sever,west Bohemia,8594.0,1762
+4055,535601,74,Ostrava - mesto,north Moravia,10673.0,3353
+6753,620523,15,Cesky Krumlov,south Bohemia,9045.0,5593
+2922,400907,43,Hradec Kralove,east Bohemia,9425.0,2419
+13201,370517,31,Tachov,west Bohemia,8930.0,10738
+78,445613,16,Jindrichuv Hraadec,south Bohemia,8427.0,67
+5433,750924,50,Svitavy,east Bohemia,8187.0,4503
+12376,590217,4,Kladno,central Bohemia,9753.0,10063
+9997,620607,67,Bruntal,north Moravia,8110.0,8094
+12890,585120,70,Karvina,north Moravia,10177.0,10478
+7291,406202,77,Vsetin,north Moravia,8909.0,6034
+1282,361127,52,Usti nad Orlici,east Bohemia,8363.0,1068
+9346,721210,43,Hradec Kralove,east Bohemia,9425.0,7546
+10777,805127,70,Karvina,north Moravia,10177.0,8742
+6473,405930,76,Sumperk,north Moravia,8369.0,5362
+7683,460401,12,Pribram,central Bohemia,8754.0,6363
+3829,720313,59,Kromeriz,south Moravia,8444.0,3166
+3800,545615,38,Louny,north Bohemia,8965.0,3143
+10636,710803,64,Zlin,south Moravia,9624.0,8625
+4024,641016,3,Beroun,central Bohemia,8980.0,3329
+12133,645626,27,Plzen - jih,west Bohemia,8561.0,9859
+12840,390727,60,Prostejov,south Moravia,,10436
+4386,456227,53,Blansko,south Moravia,8240.0,3637
+13380,420918,65,Znojmo,south Moravia,8403.0,10884
+5858,520717,52,Usti nad Orlici,east Bohemia,8363.0,4851
+10479,556020,2,Benesov,central Bohemia,8507.0,8492
+13468,601031,25,Klatovy,west Bohemia,8554.0,10954
+45,520826,20,Strakonice,south Bohemia,8547.0,37
+5318,680328,74,Ostrava - mesto,north Moravia,10673.0,4413
+6731,431126,13,Rakovnik,central Bohemia,8598.0,5574
+6235,400404,5,Kolin,central Bohemia,,5164
+7286,705210,47,Pardubice,east Bohemia,9538.0,6030
+2698,706007,31,Tachov,west Bohemia,8930.0,2227
+13098,786215,1,Hl.m. Praha,Prague,12541.0,10652
+13603,410728,46,Nachod,east Bohemia,8369.0,11065
+13172,381019,36,Liberec,north Bohemia,,10711
+3517,535624,68,Frydek - Mistek,north Moravia,9893.0,2910
+8677,550814,49,Semily,east Bohemia,8208.0,7190
+215,670924,71,Novy Jicin,north Moravia,8678.0,176
+124,670921,44,Chrudim,east Bohemia,8254.0,103
+5487,475917,56,Breclav,south Moravia,8772.0,4550
+6469,530316,4,Kladno,central Bohemia,9753.0,5358
+968,570217,69,Jesenik,north Moravia,8173.0,808
+568,605719,8,Mlada Boleslav,central Bohemia,11277.0,472
+6275,561230,13,Rakovnik,central Bohemia,8598.0,5196
+9670,480504,38,Louny,north Bohemia,8965.0,7819
+7166,640513,15,Cesky Krumlov,south Bohemia,9045.0,5927
+13620,700726,16,Jindrichuv Hradec,south Bohemia,8427.0,11079
+4177,351225,34,Chomutov,north Bohemia,9675.0,3455
+5579,510216,77,Vsetin,north Moravia,8909.0,4631
+1157,586230,4,Kladno,central Bohemia,9753.0,960
+5399,726227,24,Karlovy Vary,west Bohemia,8991.0,4476
+3606,580606,63,Vyskov,south Moravia,8288.0,2986
+9417,490308,21,Tabor,south Bohemia,9104.0,7606
+3705,655604,1,Hl.m. Praha,Prague,12541.0,3064
+9945,685414,31,Tachov,west Bohemia,8930.0,8051
+4918,680506,11,Praha - zapad,central Bohemia,9622.0,4081
+7672,530405,26,Plzen - mesto,west Bohemia,10787.0,6353
+7980,760808,16,Jindrichuv Hradec,south Bohemia,8427.0,6609
+13290,410623,16,Jindrichuv Hradec,south Bohemia,8427.0,10812
+9606,490216,52,Usti nad Orlici,east Bohemia,8363.0,7765
+7862,651017,74,Ostrava - mesto,north Moravia,10673.0,6510
+6033,660527,1,Hl.m. Praha,Prague,12541.0,4994
+1681,401125,34,Chomutov,north Bohemia,9675.0,1389
+2739,500126,13,Rakovnik,central Bohemia,8598.0,2262
+9760,690217,27,Plzen - jih,west Bohemia,8561.0,7894
+2831,805709,68,Frydek - Mistek,north Moravia,9893.0,2343
+4056,525726,63,Vyskov,south Moravia,8288.0,3354
+2606,430104,31,Tachov,west Bohemia,8930.0,2153
+11855,571201,11,Praha - zapad,central Bohemia,9622.0,9631
+210,391130,66,Zdar nad Sazavou,south Moravia,8512.0,173
+1594,390929,56,Brclav,south Moravia,8772.0,1318
+4656,420916,1,Hl.m. Praha,Prague,12541.0,3862
+46,405130,19,Prachatice,south Bohemia,8402.0,38
+10818,720804,64,Zlin,south Moravia,9624.0,8776
+8777,535411,11,Praha - zapad,central Bohemia,9622.0,7274
+7521,605209,74,Ostrava - mesto,north Moravia,10673.0,6226
+9973,456003,24,Karlovy Vary,west Bohemia,8991.0,8073
+9450,436011,68,Frydek - Mistek,north Moravia,9893.0,7632
+5245,425318,38,Louny,north Bohemia,8965.0,4354
+2277,790325,1,Hl.m. Praha,Prague,12541.0,1876
+6691,421015,43,Hradec Kralove,east Bohemia,9425.0,5541
+2623,655716,16,Jindrichuv Hradec,south Bohemia,8427.0,2167
+2,450204,1,Hl.m. Praha,Prague,12541.0,2
+981,600628,5,Kolin,central Bohemia,9307.0,817
+1327,636231,20,Strakonice,south Bohemia,8547.0,1106
+7772,766230,1,Hl.m. Praha,Prague,12541.0,6440
+6544,740804,66,Zdar nad Sazavou,south Moravia,8512.0,5422
+3907,546209,1,Hl.m. Praha,Prague,12541.0,3230
+9457,780926,46,Nachod,east Bohemia,8369.0,7637
+2422,765609,68,Frydek - Mistek,north Moravia,9893.0,1993
+2403,635125,1,Hl.m. Praha,Prague,12541.0,1978
+12325,641030,8,Mlada Boleslav,central Bohemia,,10019
+4182,410623,16,Jindrichuv Hradec,south Bohemia,8427.0,3460
+10492,371111,70,Karvina,north Moravia,10177.0,8505
+5389,680831,17,Pelhrimov,south Bohemia,8114.0,4467
+2592,805831,1,Hl.m. Praha,Prague,12541.0,2143
+1608,411111,53,Blansko,south Moravia,8240.0,1329
+6936,595227,52,Usti nad Orlici,east Bohemia,8363.0,5735
+6551,485812,24,Karlovy Vary,west Bohemia,8991.0,5428
+5642,576104,70,Karvina,north Moravia,10177.0,4681
+4882,781221,36,Liberec,north Bohemia,9198.0,4052
+7186,445601,27,Plzen - jih,west Bohemia,8561.0,5944
+11274,690414,64,Zlin,south Moravia,9624.0,9159
+11886,415913,61,Trebic,south Moravia,8814.0,9656
+13694,765120,1,Hl.m. Praha,Prague,12541.0,11141
+6363,736020,4,Kladno,central Bohemia,,5267
+11662,720403,76,Sumperk,north Moravia,8369.0,9472
+12378,465827,76,Sumperk,north Moravia,8369.0,10065
+1662,670907,53,Blansko,south Moravia,8240.0,1374
+2190,741022,28,Plzen - sever,west Bohemia,8594.0,1808
+10459,645809,17,Pelhrimov,south Bohemia,8114.0,8475
+12396,705117,62,Uherske Hradiste,south Moravia,8544.0,10079
+3984,645313,1,Hl.m. Praha,Prague,12541.0,3293
+12616,655126,27,Plzen - jih,west Bohemia,8561.0,10257
+13276,770120,76,Sumperk,north Moravia,8369.0,10799
+11683,800128,7,Melnik,central Bohemia,9920.0,9491
+4527,635204,1,Hl.m. Praha,Prague,12541.0,3752
+12464,591217,39,Most,north Bohemia,10446.0,10131
+9675,705219,60,Prostejov,south Moravia,8441.0,7824
+6366,660221,49,Semily,east Bohemia,8208.0,5269
+2621,560509,51,Trutnov,east Bohemia,8541.0,2165
+2205,521212,55,Brno - venkov,south Moravia,8743.0,1819
+1286,505313,52,Usti nad Orlici,east Bohemia,8363.0,1071
+6987,680129,1,Hl.m. Praha,Prague,12541.0,5774
+6803,806207,5,Kolin,central Bohemia,9307.0,5632
+11063,556104,64,Zlin,south Moravia,9624.0,8982
+12943,701012,55,Brno - venkov,south Moravia,8743.0,10520
+3962,521128,74,Ostrava - mesto,north Moravia,,3273
+7765,585224,1,Hl.m. Praha,Prague,12541.0,6434
+9717,526110,52,Usti nad Orlici,east Bohemia,8363.0,7859
+9995,580707,54,Brno - mesto,south Moravia,9897.0,8092
+5253,466007,69,Jesenik,north Moravia,8173.0,4361
+13113,761125,11,Praha - zapad,central Bohemia,9622.0,10663
+12908,410312,12,Pribram,central Bohemia,8754.0,10493
+5322,565313,73,Opava,north Moravia,8746.0,4415
+10043,651029,45,Jicin,east Bohemia,8390.0,8129
+10389,435815,20,Strakonice,south Bohemia,8547.0,8411
+12464,591217,39,Most,north Bohemia,10446.0,10131
+5965,510410,50,Svitavy,east Bohemia,8187.0,4937
+10662,495825,60,Prostejov,south Moravia,8441.0,8645
+7324,635318,1,Hl.m. Praha,Prague,12541.0,6061
+1300,791027,45,Jicin,east Bohemia,8390.0,1083
+11250,465923,26,Plzen - mesto,west Bohemia,10787.0,9138
+5788,620504,72,Olomouc,north Moravia,8994.0,4794
+5395,620601,45,Jicin,east Bohemia,8390.0,4473
+9546,556102,50,Svitavy,east Bohemia,8187.0,7713
+8074,581007,61,Trebic,south Moravia,8814.0,6686
+10200,805216,13,Rakovnik,central Bohemia,8598.0,8261
+1311,566218,54,Brno - mesto,south Moravia,9897.0,1093
+3767,360907,14,Ceske Budejovice,south Bohemia,10045.0,3115
+11409,805502,32,Ceska Lipa,north Bohemia,9272.0,9265
+3264,506020,63,Vyskov,south Moravia,8288.0,2705
+11195,531205,58,Jihlava,south Moravia,8757.0,9093
+8359,791206,74,Ostrava - mesto,north Moravia,10673.0,6924
+12561,660620,38,Louny,north Bohemia,8965.0,10215
+10075,640701,48,Rychnov nad Kneznou,east Bohemia,9060.0,8158
+8333,660201,60,Protejov,south Moravia,,6902
+8568,716203,1,Hl.m. Praha,Prague,12541.0,7099
+11252,656208,32,Ceska Lipa,north Bohemia,9272.0,9140
+5618,535322,63,Vyskov,south Moravia,8288.0,4660
+11637,510612,73,Opava,north Moravia,8746.0,9455
+13750,806113,12,Pribram,central Bohemia,8754.0,11186
+3414,476017,11,Praha - zapad,central Bohemia,9622.0,2824
+9846,675701,54,Brno - mesto,south Moravia,9897.0,7966
+11314,360602,45,Jicin,east Bohemia,8390.0,9188
+13657,635512,59,Kromeriz,south Moravia,8444.0,11111
+6042,631012,53,Blansko,south Moravia,8240.0,5001
+13690,630516,70,Karvina,north Moravia,10177.0,11138
+4956,461010,6,Kutna Hora,central Bohemia,8546.0,4116
+10076,696225,26,Plzen - mesto,west Bohemia,10787.0,8159
+10090,805314,29,Rokycany,west Bohemia,8843.0,8169
+6039,585703,1,Hl.m. Praha,Prague,12541.0,4999
+5826,680909,15,Cesky Krumlov,south Bohemia,9045.0,4825
+10543,455223,14,Ceske Budejovice,south Bohemia,10045.0,8547
+6749,435929,9,Nymburk,central Bohemia,8899.0,5591
+1554,441215,55,Brno - venkov,south Moravia,8743.0,1284
+5699,501008,73,Opava,north Moravia,8746.0,4725
+3546,710228,3,Beroun,central Bohemia,8980.0,2936
+4710,615509,52,Usti nad Orlici,east Bohemia,8363.0,3906
+158,455703,40,Teplice,north Bohemia,,132
+9611,580527,23,Cheb,west Bohemia,8624.0,7769
+3291,470123,52,Usti nad Orlici,east Bohemia,8363.0,2725
+31,620209,68,Frydek - Mistek,north Moravia,9893.0,25
+12843,530505,66,Zdar nad Sazavou,south Moravia,8512.0,10439
+4968,380526,50,Svitavy,east Bohemia,8187.0,4127
+3670,805917,44,Chrudim,east Bohemia,8254.0,3037
+2834,490523,52,Usti nad Orlici,east Bohemia,8363.0,2345
+7325,750124,24,Karlovy Vary,west Bohemia,8991.0,6062
+12756,495121,22,Domazlice,west Bohemia,8620.0,10365
+5333,675529,39,Most,north Bohemia,10446.0,4423
+5774,605115,46,Nachod,east Bohemia,8369.0,4784
+4916,390109,52,Usti nad Orlici,east Bohemia,8363.0,4079
+1663,570429,19,Prachatice,south Bohemia,8402.0,1375
+13090,805418,2,Benesov,central Bohemia,8507.0,10645
+12095,390227,47,Pardubice,east Bohemia,9538.0,9828
+10702,380503,17,Pelhrimov,south Bohemia,8114.0,8680
+8737,485411,17,Pelhrimov,south Bohemia,8114.0,7240
+12382,551129,1,Hl.m. Praha,Prague,12541.0,10068
+2470,430614,53,Blansko,south Moravia,8240.0,2035
+5521,735515,9,Nymburk,central Bohemia,8899.0,4580
+13447,705505,13,Rakovnik,central Bohemia,8598.0,10940
+11866,370902,1,Hl.m. Praha,Prague,12541.0,9640
+6511,530807,47,Pardubice,east Bohemia,9538.0,5395
+6317,575127,77,Vsetin,north Moravia,8909.0,5228
+10269,405511,70,Karvina,north Moravia,10177.0,8316
+11609,570211,59,Kromeriz,south Moravia,,9433
+3294,570308,52,Usti nad Orlici,east Bohemia,8363.0,2728
+8636,416112,71,Novy Jicin,north Moravia,8678.0,7156
+3013,505318,51,Trutnov,east Bohemia,8541.0,2496
+10528,525216,47,Pardubice,east Bohemia,9538.0,8533
+5171,565923,64,Zlin,south Moravia,9624.0,4293
+11105,575201,70,Karvina,north Moravia,10177.0,9017
+11851,700402,65,Znojmo,south Moravia,8403.0,9627
+3113,716112,60,Prostejov,south Moravia,8441.0,2580
+9403,740322,16,Jindrichuv Hradec,south Bohemia,8427.0,7594
+11126,655122,1,Hl.m. Praha,Prague,12541.0,9034
+8506,796225,69,Jesenik,north Moravia,8173.0,7049
+1404,686220,11,Praha - zapad,central Bohemia,9622.0,1166
+2590,646019,42,Havlickuv Brod,east Bohemia,8388.0,2142
+1917,695313,69,Jesenik,north Moravia,8173.0,1583
+3576,395315,1,Hl.m. Praha,Prague,12541.0,2962
+6001,370501,60,Prostejov,south Moravia,,4969
+2148,535720,31,Tachov,west Bohemia,8930.0,1772
+11359,720820,11,Praha - zapad,central Bohemia,9622.0,9225
+3649,596025,10,Praha - vychod,central Bohemia,10124.0,3021
+13071,560218,41,Usti nad Labem,north Bohemia,9832.0,10630
+9418,500410,1,Hl.m. Praha,Prague,12541.0,7607
+8615,395413,12,Pribram,central Bohemia,8754.0,7136
+6185,485305,58,Jihlava,south Moravia,8757.0,5126
+9755,515605,23,Cheb,west Bohemia,8624.0,7890
+2514,570211,59,Kromeriz,south Moravia,8444.0,2073
+11768,715912,1,Hl.m. Praha,Prague,12541.0,9560
+8089,650406,35,Jablonec n. Nisou,north Bohemia,8867.0,6699
+10209,751027,59,Kromeriz,south Moravia,8444.0,8268
+352,400827,56,Breclav,south Moravia,8772.0,290
+11149,650714,43,Hradec Kralove,east Bohemia,9425.0,9052
+2759,740126,2,Benesov,central Bohemia,8507.0,2279
+6255,465101,54,Brno - mesto,south Moravia,9897.0,5180
+4620,406101,54,Brno - mesto,south Moravia,9897.0,3834
+2746,710225,1,Hl.m. Praha,Prague,12541.0,2268
+10275,705125,77,Vsetin,north Moravia,8909.0,8321
+4377,780131,48,Rychnov nad Kneznou,east Bohemia,9060.0,3629
+3822,531126,48,Rychnov nad Kneznou,east Bohemia,9060.0,3161
+12844,461015,45,Jicin,east Bohemia,8390.0,10440
+2063,505926,68,Frydek - Mistek,north Moravia,9893.0,1698
+13924,525909,54,Brno - mesto,south Moravia,9897.0,11328
+6616,530618,1,Hl.m. Praha,Prague,12541.0,5481
+10997,725206,1,Hl.m. Praha,Prague,12541.0,8926
+4529,760916,37,Litomerice,north Bohemia,9065.0,3754
+9273,555826,39,Most,north Bohemia,10446.0,7485
+13556,580719,32,Ceska Lipa,north Bohemia,9272.0,11027
+11976,396027,54,Brno - mesto,south Moravia,9897.0,9730
+7434,425404,34,Chomutov,north Bohemia,9675.0,6157
+116,420128,74,Ostrava - mesto,north Moravia,10673.0,97
+3471,525929,1,Hl.m. Praha,Prague,12541.0,2872
+11598,775923,54,Brno - mesto,south Moravia,9897.0,9424
+8670,435107,5,Kolin,central Bohemia,9307.0,7184
+6422,600923,28,Plzen - sever,west Bohemia,8594.0,5317
+10355,765710,14,Ceske Budejovice,south Bohemia,10045.0,8381
+533,415519,54,Brno - mesto,south Moravia,9897.0,442
+421,650731,54,Brno - mesto,south Moravia,9897.0,344
+1029,545316,1,Hl.m. Praha,Prague,12541.0,854
+10746,710804,53,Blansko,south Moravia,8240.0,8713
+5376,700123,14,Ceske Budejovice,south Bohemia,10045.0,4456
+4937,606109,54,Brno - mesto,south Moravia,9897.0,4099
+13845,730216,15,Cesky Krumlov,south Bohemia,9045.0,11265
+9872,675317,9,Nymburk,central Bohemia,8899.0,7990
+5364,640314,62,Uherske Hradiste,south Moravia,8544.0,4447
+2267,665410,1,Hl.m. Praha,Prague,12541.0,1869
+12599,560101,44,Chrudim,east Bohemia,8254.0,10243
+2708,580812,73,Opava,north Moravia,8746.0,2236
+4217,515625,9,Nymburk,central Bohemia,8899.0,3489
+5468,445527,68,Frydek - Mistek,north Moravia,9893.0,4533
+1130,406126,70,Karvina,north Moravia,10177.0,938
+5366,715920,60,Prostejov,south Moravia,8441.0,4448
+13190,561128,71,Novy Jicin,north Moravia,8678.0,10728
+1020,775510,72,Olomouc,north Moravia,8994.0,846
+2841,735410,18,Pisek,south Bohemia,8968.0,2350
+9505,580821,1,Hl.m. Praha,Prague,12541.0,7674
+7959,785629,1,Hl.m. Praha,Prague,12541.0,6592
+3906,361223,64,Zlin,south Moravia,9624.0,3229
+9555,475515,13,Rakovnik,central Bohemia,8598.0,7721
+9569,505718,19,Prachatice,south Bohemia,8402.0,7733
+6034,390815,20,Strakonice,south Bohemia,8547.0,4995
+1197,666002,6,Kutna Hora,central Bohemia,8546.0,993
+2342,481218,70,Karvina,north Moravia,10177.0,1928
+13608,635515,37,Litomerice,north Bohemia,9065.0,11069
+10273,585927,51,Trutnov,east Bohemia,8541.0,8320
+2823,466218,70,Karvina,north Moravia,10177.0,2335
+3324,715413,26,Plzen - mesto,west Bohemia,10787.0,2753
+7299,380916,1,Hl.m. Praha,Prague,12541.0,6040
+13955,456030,1,Hl.m. Praha,Prague,12541.0,11349
+1511,625306,13,Rakovnik,central Bohemia,8598.0,1252
+2451,391206,42,Havlickuv Brod,east Bohemia,8388.0,2018
+11596,406204,70,Kaarvina,north Moravia,10177.0,9422
+4434,640329,64,Zlin,south Moravia,9624.0,3679
+1505,715625,65,Znojmo,south Moravia,8403.0,1247
+272,446025,70,Karvina,north Moravia,10177.0,226
+1793,455317,41,Usti nad Labem,north Bohemia,9832.0,1480
+10382,655217,20,Strakonice,south Bohemia,8547.0,8405
+7723,665614,48,Rychnov nad Kneznou,east Bohemia,9060.0,6397
+7567,370315,5,Kolin,central Bohemia,9307.0,6265
+3163,645526,1,Hl.m. Praha,Prague,12541.0,2622
+631,565322,70,Karvina,north Moravia,10177.0,525
+6367,700428,44,Chrudim,east Bohemia,8254.0,5270
+3601,380803,19,Prachatice,south Bohemia,8402.0,2982
+2489,755128,64,Zlin,south Moravia,9624.0,2051
+9582,425414,2,Benesov,central Bohemia,8507.0,7745
+11685,655723,64,Zlin,south Moravia,9624.0,9493
+1985,371213,6,Kutna Hora,central Bohemia,8546.0,1638
+11545,665122,1,Hl.m. Praha,Prague,12541.0,9377
+8105,630312,72,Olomouc,north Moravia,8994.0,6715
+12382,551129,1,Hl.m. Praha,Prague,12541.0,10068
+7065,715707,5,Kolin,central Bohemia,9307.0,5837
+9915,670710,27,Plzen - jih,west Bohemia,,8027
+861,565913,1,Hl.m. Praha,Prague,12541.0,718
+11123,480129,47,Pardubice,east Bohemia,9538.0,9031
+9593,685128,74,Ostrava - mesto,north Moravia,10673.0,7753
+9196,395423,21,Tabor,south Bohemia,9104.0,7418
+13051,650113,55,Brno - venkov,south Moravia,8743.0,10613
+3616,645414,77,Vsetin,north Moravia,8909.0,2994
+946,510806,54,Brno - mesto,south Moravia,9897.0,790
+9202,620209,68,Frydek - Mistek,north Moravia,9893.0,7424
+2581,536119,52,Usti nad Orlici,east Bohemia,8363.0,2134
+5384,350721,73,Opava,north Moravia,8746.0,4462
+11461,740708,70,Karvina,north Moravia,10177.0,9307
+5337,610502,1,Hl.m. Praha,Prague,12541.0,4427
+9366,750626,72,Olomouc,north Moravia,8994.0,7562
+13852,720126,5,Kolin,central Bohemia,9307.0,11271
+4299,775915,50,Svitavy,east Bohemia,8187.0,3562
+3730,455807,59,Kromeriz,south Moravia,8444.0,3084
+6798,485803,61,Trebic,south Moravia,8814.0,5628
+603,665309,13,Rakovnik,central Bohemia,8598.0,501
+5203,455908,61,Trebic,south Moravia,,4320
+10040,686030,37,Litomerice,north Bohemia,9065.0,8127
+10198,760524,31,Tachov,west Bohemia,8930.0,8260
+8130,765508,62,Uherske Hradiste,south Moravia,8544.0,6738
+6499,630201,44,Chrudim,east Bohemia,8254.0,5385
+1851,755912,31,Tacohv,west Bohemia,8930.0,1527
+2522,370908,74,Ostrava - mesto,north Moravia,10673.0,2080
+8666,715828,7,Melnik,central Bohemia,9920.0,7180
+5727,530224,54,Brno - mesto,south Moravia,9897.0,4746
+11304,606020,28,Plzen - sever,west Bohemia,8594.0,9179
+12547,636013,70,Karvina,north Moravia,10177.0,10202
+2141,510906,28,Plzen - sever,west Bohemia,8594.0,1766
+6359,760706,64,Zlin,south Moravia,9624.0,5263
+13539,780907,63,Vyskov,south Moravia,8288.0,11013
+1208,755901,70,Karvina,north Moravia,10177.0,1004
+6789,790326,57,Hodonin,south Moravia,8720.0,5622
+4099,455503,12,Pribram,central Bohemia,8754.0,3390
+2966,550220,65,Znojmo,south Moravia,8403.0,2456
+10350,615914,29,Rokycany,west Bohemia,8843.0,8377
+7241,575906,57,Hodonin,south Moravia,8720.0,5991
+7435,575416,67,Bruntal,north Moravia,8110.0,6158
+7010,670630,70,Karvina,north Moravia,10177.0,5794
+6729,571227,15,Cesky Krumlov,south Bohemia,9045.0,5572
+9721,541205,34,Chomutov,north Bohemia,9675.0,7861
+1852,620905,50,Svitavy,east Bohemia,8187.0,1528
+12328,445408,1,Hl.m. Praha,Prague,12541.0,10022
+2809,790214,33,Decin,north Bohemia,8705.0,2322
+3038,465305,6,Kutna Hora,central Bohemia,8546.0,2516
+8064,666129,54,Brno - mesto,south Moravia,9897.0,6678
+8432,685106,38,Louny,north Bohemia,8965.0,6985
+1215,440506,45,Jicin,east Bohemia,8390.0,1011
+8392,665508,36,Liberec,north Bohemia,9198.0,6950
+8356,690904,3,Beroun,central Bohemia,8980.0,6922
+8502,430419,51,Trutnov,east Bohemia,8541.0,7045
+426,370601,72,Olomouc,north Moravia,8994.0,349
+939,520803,21,Tabor,south Bohemia,9104.0,785
+13089,795214,16,Jindrichuv Hradec,south Bohemia,8427.0,10644
+6178,406015,1,Hl.m. Praha,Prague,12541.0,5120
+1913,680415,69,Jesenik,north Moravia,8173.0,1580
+12308,781129,64,Zlin,south Moravia,9624.0,10005
+9456,416207,40,Teplice,north Bohemia,9317.0,7636
+12432,650307,55,Brno - venkov,south Moravia,,10105
+9702,516116,33,Decin,north Bohemia,8705.0,7844
+7678,620407,3,Beroun,central Bohemia,8980.0,6358
+13590,770803,59,Kromeriz,south Moravia,8444.0,11054
+7150,635916,45,Jicin,east Bohemia,8390.0,5912
+11804,441212,74,Ostrava - mesto,north Moravia,10673.0,9591
+13912,751120,50,Svitavy,east Bohemia,8187.0,11317
+9833,640921,51,Trutnov,east Bohemia,8541.0,7957
+2952,785117,52,Usti nad Orlici,east Bohemia,8363.0,2445
+976,556119,16,Jindrichuv Hradec,south Bohemia,8427.0,813
+6175,640517,72,Olomouc,north Moravia,8994.0,5118
+7727,585613,31,Tachov,west Bohemia,8930.0,6400
+13548,760318,1,Hl.m. Praha,Prague,12541.0,11021
+5801,796210,26,Plzen - mesto,west Bohemia,10787.0,4803
+13285,351225,34,Chomutov,north Bohemia,9675.0,10807
+7814,765106,61,Trebic,south Moravia,8814.0,6472
+6077,805430,54,Brno - mesto,south Moravia,9897.0,5033
+5606,800806,4,Kladno,central Bohemia,9753.0,4650
+6301,495308,55,Brno - venkov,south Moravia,8743.0,5215
+333,711019,38,Louny,north Bohemia,8965.0,276
+12859,765521,1,Hl.m. Praha,Prague,12541.0,10451
+10159,380106,50,Svitavy,east Bohemia,8187.0,8225
+3257,785511,73,Opava,north Moravia,8746.0,2699
+6257,425820,75,Prerov,north Moravia,8819.0,5181
+6383,700107,15,Cesky Krumlov,south Bohemia,9045.0,5283
+13451,556118,44,Chrudim,east Bohemia,8254.0,10942
+4672,490828,44,Chrudim,east Bohemia,8254.0,3875
+11701,490414,9,Nymburk,central Bohemia,8899.0,9504
+10287,625903,48,Rychnov nad Kneznou,east Bohemia,9060.0,8330
+992,480521,19,Prachatice,south Bohemia,8402.0,825
+7843,660511,6,Kutna Hora,central Bohemia,8546.0,6495
+11857,520826,70,Karvina,north Moravia,10177.0,9633
+2853,565425,28,Plzen - sever,west Bohemia,8594.0,2361
+5911,351003,14,Ceske Budejovice,south Bohemia,10045.0,4894
+3542,390902,10,Praha - vychod,central Bohemia,10124.0,2933
+10566,426109,74,Ostrava - mesto,north Moravia,10673.0,8566
+4722,720128,8,Mlada Boleslav,central Bohemia,11277.0,3916
+8661,545511,1,Hl.m. Praha,Prague,12541.0,7176
+9880,706210,10,Praha - vychod,central Bohemia,10124.0,7997
+2259,505102,19,Prachatice,south Bohemia,8402.0,1862
+12079,725812,64,Zlin,south Moravia,9624.0,9814
+5574,705912,9,Nymburk,central Bohemia,8899.0,4626
+11754,661103,62,Uherske Hradiste,south Moravia,8544.0,9548
+1533,601222,55,Brno - venkov,south Moravia,8743.0,1270
+9316,586026,63,Vyskov,south Moravia,8288.0,7523
+5468,445527,68,Frydek - Mistek,north Moravia,9893.0,4533
+6408,560629,47,Pardubice,east Bohemia,,5305
+5642,576104,70,Karvina,north Moravia,10177.0,4681
+11004,471116,63,Vyskov,south Moravia,8288.0,8931
+12003,760623,74,Ostrava - mesto,north Moravia,,9750
+8667,675212,77,Vsetin,north Moravia,8909.0,7181
+10714,465331,66,Zdar nad Sazavou,south Moravia,8512.0,8688
+5143,730309,77,Vsetin,north Moravia,8909.0,4268
+127,506227,21,Tabor,south Bohemia,9104.0,105
+13490,695525,18,Pisek,south Bohemia,8968.0,10973
+7195,620911,50,Svitavy,east Bohemia,8187.0,5952
+12102,685907,21,Tabor,south Bohemia,9104.0,9833
+2721,505626,24,Karlovy Vary,west Bohemia,,2247
+13820,485731,33,Decin,north Bohemia,8705.0,11244
+11337,690403,29,Rokycany,west Bohemia,8843.0,9208
+9173,450204,1,Hl.m. Praha,Prague,12541.0,7401
+9340,670822,54,Brno - mesto,south Moravia,9897.0,7542
+6892,515322,1,Hl.m. Praha,Prague,12541.0,5698
+13640,555609,28,Plzen - sever,west Bohemia,8594.0,11096
+458,610724,68,Frydek - Mistek,north Moravia,9893.0,378
+4474,646209,3,Beroun,central Bohemia,8980.0,3711
+10095,765206,1,Hl.m.Praha,Prague,12541.0,8173
+5565,666222,3,Beroun,central Bohemia,8980.0,4618
+11114,520726,1,Hl.m. Praha,Prague,12541.0,9024
+7815,465119,4,Kladno,central Bohemia,9753.0,6473
+13803,471114,1,Hl.m. Praha,Prague,12541.0,11231
+3763,775812,38,Louny,north Bohemia,8965.0,3112
+6115,536225,13,Rakovnik,central Bohemia,8598.0,5066
+4291,515507,58,Jihlava,south Moravia,8757.0,3556
+13955,456030,1,Hl.m. Praha,Prague,12541.0,11349
+13576,740707,72,Olomouc,north Moravia,8994.0,11042
+12802,690812,1,Hl.m. Praha,Prague,12541.0,10404
+1051,715826,73,Opava,north Moravia,8746.0,873
+2195,425913,68,Frydek - Mistek,north Moravia,,1811
+4352,710724,72,Olomouc,north Moravia,8994.0,3608
+9370,751220,59,Kromeriz,south Moravia,8444.0,7565
+10654,625716,46,Nachod,east Bohemia,8369.0,8639
+11874,690119,1,Hl.m. Praha,Prague,12541.0,9646
+2166,475722,30,Sokolov,west Bohemia,9650.0,1787
+12850,550826,72,Olomouc,north Moravia,8994.0,10445
+12416,730530,1,Hl.m. Praha,Prague,12541.0,10093
+4132,621015,42,Havlickuv Brod,east Bohemia,8388.0,3418
+2700,450222,34,Chomutov,north Bohemia,9675.0,2228
+1944,575122,31,Tachov,west Bohemia,8930.0,1603
+132,530126,36,Liberec,north Bohemia,9198.0,110
+7576,620710,38,Louny,north Bohemia,,6273
+13480,530601,16,Jindrichuv Hradec,south Bohemia,8427.0,10963
+389,745630,47,Pardubice,east Bohemia,9538.0,319
+2316,700325,1,Hl.m. Praha,Prague,12541.0,1906
+6349,721203,72,Olomouc,north Moravia,8994.0,5256
+7339,745228,19,Prachatice,south Bohemia,8402.0,6075
+4169,805219,58,Jihlava,south Moravia,8757.0,3448
+4584,495624,7,Melnik,central Bohemia,9920.0,3804
+11683,800128,7,Melnik,central Bohemia,9920.0,9491
+2083,430312,71,Novy Jicin,north Moravia,8678.0,1718
+10987,616003,62,Uherske Hradiste,south Moravia,8544.0,8919
+7366,735412,29,Rokycany,west Bohemia,,6097
+980,610930,40,Teplice,north Bohemia,9317.0,816
+8096,796102,38,Louny,north Bohemia,8965.0,6706
+10555,351215,1,Hl.m. Praha,Prague,12541.0,8558
+11208,575305,10,Praha - vychod,central Bohemia,10124.0,9104
+3855,390320,29,Rokycany,west Bohemia,8843.0,3189
+4652,620226,53,Blansko,south Moravia,8240.0,3859
+4386,456227,53,Blansko,south Moravia,8240.0,3637
+5517,640313,57,Hodonin,south Moravia,8720.0,4576
+12625,581207,54,Brno - mesto,south Moravia,9897.0,10266
+2008,400607,47,Pardubice,east Bohemia,9538.0,1656
+5133,595810,66,Zdar nad Sazavou,south Moravia,8512.0,4259
+11709,610803,1,Hl.m. Praha,Prague,12541.0,9510
+9226,396225,64,Zlin,south Moravia,9624.0,7445
+5320,515407,17,Pelhrimov,south Bohemia,8114.0,4414
+11362,665111,51,Trutnov,east Bohemia,8541.0,9227
+798,405212,27,Plzen - jih,west Bohemia,8561.0,666
+12729,680321,36,Liberec,north Bohemia,9198.0,10345
+10517,805912,54,Brno - mesto,south Moravia,9897.0,8523
+9844,450803,55,Brno - venkov,south Moravia,8743.0,7965
+10510,455126,23,Cheb,west Bohemia,8624.0,8519
+13405,580813,32,Ceska Lipa,north Bohemia,9272.0,10905
+13134,626103,1,Hl..m Praha,Prague,12541.0,10679
+4861,776101,57,Hodonin,south Moravia,8720.0,4033
+3284,360702,2,Benesov,central Bohemia,8507.0,2720
+11906,441203,76,Sumperk,north Moravia,8369.0,9673
+1755,655818,65,Znojmo,south Moravia,8403.0,1447
+11405,645729,68,Frydek - Mistek,north Moravia,9893.0,9263
+3793,515620,39,Most,north Bohemia,10446.0,3137
+13968,680413,61,Trebic,south Moravia,8814.0,11359
+5232,485406,74,Ostrava - mesto,north Moravia,10673.0,4342
+272,446025,70,Karvina,north Moravia,10177.0,226
+2822,581019,50,Svitavy,east Bohemia,8187.0,2334
+11130,615408,1,Hl.m. Praha,Prague,12541.0,9037
+11266,380925,9,Nymburk,central Bohemia,8899.0,9153
+6946,705129,74,Ostrava - mesto,north Moravia,10673.0,5742
+6015,731121,54,Brno - mesto,south Moravia,9897.0,4981
+4433,680222,1,Hl.m. Praha,Prague,12541.0,3678
+9236,565507,31,Tachov,west Bohemia,8930.0,7454
+2843,666006,70,Karvina,north Moravia,10177.0,2352
+11286,406127,56,Breclav,south Moravia,8772.0,9167
+3800,545615,38,Louny,north Bohemia,8965.0,3143
+3929,571101,74,Ostrava - mesto,north Moravia,10673.0,3249
+13687,590523,75,Prerov,north Moravia,8819.0,11135
+4520,575628,1,Hl.m. Praha,Prague,12541.0,3747
+9663,450924,19,Prachatice,south Bohemia,8402.0,7815
+1501,460122,68,Frydek - Mistek,north Moravia,9893.0,1244
+9775,600623,70,Karvina,north Moravia,10177.0,7907
+9641,450126,64,Zlin,south Moravia,9624.0,7795
+3687,720206,49,Semily,east Bohemia,8208.0,3050
+11050,575504,70,Karvina,north Moravia,10177.0,8972
+11121,715410,72,Olomouc,north Moravia,8994.0,9030
+12303,745405,24,Karlovy Vary,west Bohemia,8991.0,10001
+4712,605606,37,Litomerice,north Bohemia,9065.0,3907
+6196,430309,68,Frydek - Mistek,north Moravia,9893.0,5133
+8548,455510,57,Hodonin,south Moravia,8720.0,7082
+11371,416104,37,Litomerice,north Bohemia,9065.0,9235
+8366,605521,41,Usti nad Labem,north Bohemia,9832.0,6930
+1216,455612,65,Znojmo,south Moravia,8403.0,1012
+2686,515324,19,Prachatice,south Bohemia,8402.0,2218
+403,735526,42,Havlickuv Brod,east Bohemia,8388.0,330
+7390,371104,1,Hl.m. Praha,Prague,12541.0,6118
+11516,381109,59,Kromeriz,south Moravia,8444.0,9353
+9798,505302,69,Jesenik,north Moravia,8173.0,7926
+12102,685907,21,Tabor,south Bohemia,9104.0,9833
+10828,576123,1,Hl.m. Praha,Prague,12541.0,8784
+3629,471213,42,Havlickuv Brod,east Bohemia,8388.0,3005
+2560,745620,70,Karvina,north Moravia,10177.0,2116
+11271,371208,18,Pisek,south Bohemia,8968.0,9156
+12050,430530,52,Usti nad Orlici,east Bohemia,8363.0,9790
+5684,555302,8,Mlada Boleslav,central Bohemia,11277.0,4715
+13412,540320,1,Hl.m. Praha,Prague,12541.0,10911
+4417,760424,1,Hl.m. Praha,Prague,12541.0,3664
+9930,720623,9,Nymburk,central Bohemia,8899.0,8039
+1705,465701,19,Prachatice,south Bohemia,8402.0,1407
+13246,425113,46,Nachod,east Bohemia,8369.0,10774
+8510,470524,55,Brno - venkov,south Moravia,8743.0,7052
+4768,605403,1,Hl.m. Praha,Prague,12541.0,3953
+10475,485828,51,Trutnov,east Bohemia,8541.0,8489

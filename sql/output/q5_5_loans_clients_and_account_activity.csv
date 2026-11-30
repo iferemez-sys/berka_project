@@ -1,0 +1,26 @@
+loan_id,gender,region,age_at_loan,amount,duration,status,n_tx,avg_balance
+5132,M,central Bohemia,34,538500,60,C,47,34732.0
+7142,F,Prague,18,482940,60,D,118,25298.0
+5970,M,south Moravia,47,465072,48,C,61,31856.0
+6228,F,north Moravia,52,464520,60,B,81,41547.0
+6704,F,west Bohemia,33,417060,60,C,23,33502.0
+6272,F,north Moravia,34,398640,60,C,68,64489.0
+7271,F,central Bohemia,15,392460,60,C,4,35263.0
+5282,F,north Moravia,27,388512,48,D,10,60500.0
+5563,M,north Moravia,46,380160,60,C,12,54383.0
+6109,M,south Moravia,21,368880,60,C,10,45231.0
+5494,F,south Moravia,23,360000,48,C,5,45400.0
+5418,F,west Bohemia,30,347952,48,C,84,57400.0
+7004,M,central Bohemia,14,331560,60,C,87,35207.0
+6038,F,Prague,53,323472,48,A,82,40237.0
+5724,M,Prague,26,316140,60,D,81,16841.0
+7227,F,east Bohemia,39,314520,60,C,46,69693.0
+6087,M,north Bohemia,44,300660,60,C,127,58438.0
+5918,M,south Moravia,30,300204,36,A,84,35005.0
+5395,F,north Moravia,27,299088,36,B,114,46929.0
+6526,F,south Moravia,36,288468,36,A,17,37000.0
+6736,M,Prague,58,288360,60,C,60,39659.0
+6153,F,central Bohemia,14,285600,60,C,4,14296.0
+5148,F,north Bohemia,37,284280,60,C,4,34840.0
+5593,F,east Bohemia,15,277884,36,D,18,39394.0
+6232,M,south Moravia,45,276660,36,B,82,20100.0
